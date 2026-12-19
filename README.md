@@ -105,4 +105,4 @@ python -m pytest tests/ --cov=. --cov-report=term-missing
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+Copyright 2026 Maria Smith / Ernos Labs. Licensed under the [Apache License 2.0](LICENSE) — free to use, modify, and distribute for any purpose with attribution (preserve [NOTICE](NOTICE)).
